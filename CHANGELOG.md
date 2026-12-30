@@ -8,6 +8,13 @@ Releases prior to the introduction of this changelog (chart versions ≤ `4.35.1
 
 ## Historical breaking changes (inherited from upstream)
 
+## [5.4.1](https://github.com/corva-ai/redis-ha/compare/5.4.0...5.4.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* release updated Redis and HAProxy images [SEC-314] ([#43](https://github.com/corva-ai/redis-ha/issues/43)) ([36faecb](https://github.com/corva-ai/redis-ha/commit/36faecb16de634563dd3709eb18a9293871b2830))
+
 ## [5.4.0](https://github.com/corva-ai/redis-ha/compare/5.3.0...5.4.0) (2026-10-27)
 
 
